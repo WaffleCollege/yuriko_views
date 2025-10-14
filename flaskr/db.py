@@ -48,4 +48,8 @@ def init_app(app):
 
 sqlite3.register_converter(
     "timestamp", lambda v: datetime.fromisoformat(v.decode())
+<<<<<<< HEAD
 )
+=======
+)
+>>>>>>> 33f9c50 (Add templates directory)

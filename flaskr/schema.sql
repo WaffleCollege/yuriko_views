@@ -1,5 +1,8 @@
+
+-- blogsテーブルが既にあったら一度消すSQL
 DROP TABLE IF EXISTS blogs;
 
+-- blogsテーブルを作るSQL
 CREATE TABLE blogs (
     id INTEGER PRIMARY KEY,
     title TEXT NOT NULL,
